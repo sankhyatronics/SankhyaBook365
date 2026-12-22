@@ -16,4 +16,4 @@
 
 Node 26.15.1 and pnpm 11.6.0 installed the frozen lockfile. The three production builds passed with React 18.3.1 and all twelve direct Microsoft packages at 1.24.2. Heft found zero Jest suites. The packaged XML retains solution e41b62b0-2127-4dd0-8144-aa0731566d70 and component e62bd41f-ed37-4450-b0c1-7443b256e4c2 at solution version 1.0.8.0. The build left the lockfile unchanged.
 
-The old PnP dependency chain still requests React 17 types and schema-utils requests a newer webpack. No tenant was configured for the live upgrade test.
+PnP controls resolve their own React 17 types. Workspace packages use React 18 types. The webpack toolchain resolves schema-utils 4.7.0. A fresh strict frozen install and pnpm peers check passed. No tenant was configured for the live upgrade test.

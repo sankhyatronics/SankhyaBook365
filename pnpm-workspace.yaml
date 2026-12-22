@@ -56,3 +56,20 @@ allowBuilds:
   esbuild: true
   # Transitive via @pnp/spfx-property-controls -> adaptivecards; postinstall is only a console banner.
   swiper: false
+
+# PnP controls ship React 17. Keep their type dependencies local to that subtree.
+packageExtensions:
+  '@pnp/spfx-property-controls@3.21.0':
+    dependencies:
+      '@types/react': 17.0.45
+      '@types/react-dom': 17.0.17
+
+# SPFx pins webpack 5.105.4. schema-utils 4.8.2 requires webpack ^5.112.0.
+overrides:
+  'schema-utils@^4.0.0': 4.7.0
+
+# Libraries without an explicit React type peer should see the workspace React 18 types.
+hoistPattern:
+  - '*'
+  - '!@types/react'
+  - '!@types/react-dom'

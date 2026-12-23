@@ -18,12 +18,9 @@
     "react-dom": "catalog:",
     "@fluentui/react": "catalog:",
     "@microsoft/sp-core-library": "catalog:",
-    "@microsoft/sp-component-base": "catalog:",
     "@microsoft/sp-property-pane": "catalog:",
     "@microsoft/sp-webpart-base": "catalog:",
-    "@microsoft/sp-lodash-subset": "catalog:",
     "@microsoft/sp-http": "catalog:",
-    "@microsoft/sp-office-ui-fabric-core": "catalog:",
     "@sankhyatronics/airavat": "workspace:*",
     "@sankhyatronics/apiclient": "workspace:*"
   },

@@ -18,18 +18,14 @@ export function buildTree(sitePages: SitePage[]): ISitePageTreeNode[] {
   sitePages.forEach(page => {
     const currentPage = pageMap.get(page.id)!;
 
-    if (page.parentId === null || page.parentId === 0 || !pageMap.has(page.parentId)) {
-      // This is a root node
-      tree.push(currentPage);
+    const parent = page.parentId == null || page.parentId === 0
+      ? undefined
+      : pageMap.get(page.parentId);
+    if (parent) {
+      parent.children.push(currentPage);
     } else {
-      // This is a child node, find its parent
-      const parent = pageMap.get(page.parentId);
-      if (parent) {
-        parent.children.push(currentPage);
-      } else {
-        // Orphan node (parent doesn't exist), treat as root
-        tree.push(currentPage);
-      }
+      // Top-level pages and pages with a missing parent are roots.
+      tree.push(currentPage);
     }
   });
   const sortRec = (nodes: ISitePageTreeNode[]) => {

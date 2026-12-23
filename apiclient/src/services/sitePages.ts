@@ -105,10 +105,7 @@ export const sitePagesService = (http: AxiosInstance) => ({
     }
     if (!newPage?.data?.id) return undefined;
 
-
-
     // 5) Patch list item fields: Title + Parent (dynamic internal name)
-    const me = await getWithRetry(http, `${GRAPH_BASE}/me?$select=userPrincipalName`);
     const itemId = newPage.data.listItem?.id;
     if (itemId) {
       const fieldsPayload: Record<string, any> = {

@@ -30,22 +30,13 @@ catalogs:
     '@microsoft/eslint-plugin-spfx':
       specifier: 1.24.2
       version: 1.24.2
-    '@microsoft/sp-component-base':
-      specifier: 1.24.2
-      version: 1.24.2
     '@microsoft/sp-core-library':
       specifier: 1.24.2
       version: 1.24.2
     '@microsoft/sp-http':
       specifier: 1.24.2
       version: 1.24.2
-    '@microsoft/sp-lodash-subset':
-      specifier: 1.24.2
-      version: 1.24.2
     '@microsoft/sp-module-interfaces':
-      specifier: 1.24.2
-      version: 1.24.2
-    '@microsoft/sp-office-ui-fabric-core':
       specifier: 1.24.2
       version: 1.24.2
     '@microsoft/sp-property-pane':
@@ -264,21 +255,12 @@ importers:
       '@fluentui/react':
         specifier: 'catalog:'
         version: 8.106.4(@types/react-dom@18.3.1)(@types/react@18.3.1)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
-      '@microsoft/sp-component-base':
-        specifier: 'catalog:'
-        version: 1.24.2(@types/node@22.14.0)(@types/react-dom@18.3.1)(@types/react@18.3.1)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       '@microsoft/sp-core-library':
         specifier: 'catalog:'
         version: 1.24.2(@types/node@22.14.0)
       '@microsoft/sp-http':
         specifier: 'catalog:'
         version: 1.24.2(@types/node@22.14.0)(@types/react-dom@18.3.1)(@types/react@18.3.1)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
-      '@microsoft/sp-lodash-subset':
-        specifier: 'catalog:'
-        version: 1.24.2
-      '@microsoft/sp-office-ui-fabric-core':
-        specifier: 'catalog:'
-        version: 1.24.2
       '@microsoft/sp-property-pane':
         specifier: 'catalog:'
         version: 1.24.2(@types/node@22.14.0)(@types/react-dom@18.3.1)(@types/react@18.3.1)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
@@ -2430,10 +2412,6 @@ packages:
   '@microsoft/sp-office-ui-fabric-core@1.21.1':
     resolution: {integrity: sha512-r4rfFvbVi6W02g+ikoyHMxDlcO0iHX0dtf5pK1YfZGnOzHzhkPLyhWWUxP+Jnmu7VoRecsZAw5RcQz09HP6VaQ==}
     engines: {node: '>=18.17.1 <19.0.0 || >=22.14.0 < 23.0.0'}
-
-  '@microsoft/sp-office-ui-fabric-core@1.24.2':
-    resolution: {integrity: sha512-AxV5T9xklLQ3a2zsILAhzxJuurMSKfK+Lvg3vzEv10g+foN4CLZOUB8o+wWBbKVc9lEF1brJrmIm44zdJ7NKQg==}
-    engines: {node: '>=18.17.1 <19.0.0 || >=22.14.0 <23.0.0 || >=24.0.0 <25.0.0 || >=26.0.0 <27.0.0'}
 
   '@microsoft/sp-page-context@1.21.1':
     resolution: {integrity: sha512-hrLuhcmK2fxPYq/oWCk4qrzZrnYsjreyZ5rUUN1miYoFUpoPOuPPvZ61G9hONBzht+HAjw6n5G2LwKhCM97d4g==}
@@ -12961,12 +12939,6 @@ snapshots:
   '@microsoft/sp-office-ui-fabric-core@1.21.1':
     dependencies:
       '@swc/helpers': 0.5.12
-      office-ui-fabric-core: 11.0.1
-      tslib: 2.3.1
-
-  '@microsoft/sp-office-ui-fabric-core@1.24.2':
-    dependencies:
-      '@swc/helpers': 0.5.23
       office-ui-fabric-core: 11.0.1
       tslib: 2.3.1
 

@@ -14,7 +14,7 @@
       "es-ES"
     ],
     "iconPath": "logo96.png",
-    "version": "1.0.7.0",
+    "version": "1.0.8.0",
     "includeClientSideAssets": true,
     "skipFeatureDeployment": true,
     "isDomainIsolated": false,
@@ -50,7 +50,7 @@
         "title": "SankhyaBook 365",
         "description": "SankhyaBook 365 is a modern knowledge management solution for Microsoft 365 that centralizes, organizes, and streamlines access to policies, processes, and team documentation.",
         "id": "82ebed83-ecd0-4c77-9817-89ca2ea2641e",
-        "version": "1.0.7.0"
+        "version": "1.0.8.0"
       }
     ]
   },

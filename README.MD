@@ -34,13 +34,13 @@
 ## Development Setup
 
 ### Prerequisites
-1. Install Node.js 22
-2. Install pnpm: `npm install -g pnpm`
+1. Install Node.js 22.14+ (22.x), 24.x or 26.x for SPFx 1.24.2.
+2. Install pnpm: `npm install -g pnpm@11.6.0`
 
 ### Installation
 ```bash
 # Install dependencies
-pnpm install
+pnpm install --frozen-lockfile
 
 # Build all packages
 pnpm -r build

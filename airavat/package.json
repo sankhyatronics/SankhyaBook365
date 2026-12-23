@@ -2,7 +2,7 @@
   "name": "@sankhyatronics/airavat",
   "private": true,
   "description": "React UI for the Handbook 365 SPFx web part (React 18)",
-  "version": "1.0.7",
+  "version": "1.0.8",
   "main": "dist/index.umd.js",
   "module": "dist/index.es.js",
   "types": "dist/index.d.ts",

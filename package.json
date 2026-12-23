@@ -5,10 +5,12 @@
   "packageManager": "pnpm@11.6.0",
   "version": "1.0.8",
   "engines": {
-    "node": "^22.14.0",
+    "node": "^22.14.0 || ^24.0.0 || ^26.0.0",
     "npm": "^11.4.2"
   },
   "devDependencies": {
+    "@types/react": "catalog:",
+    "@types/react-dom": "catalog:",
     "@changesets/cli": "^2.27.9"
   },
   "scripts": {

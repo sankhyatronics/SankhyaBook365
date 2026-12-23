@@ -1,7 +1,7 @@
 {
   "name": "@sankhyatronics/apiclient",
   "private": true,
-  "version": "1.0.7",
+  "version": "1.0.8",
   "description": "Microsoft Graph client used by the Handbook 365 SPFx web part",
   "type": "module",
   "main": "./dist/index.cjs",
